@@ -1,0 +1,7 @@
+{
+  "name": "Gesture Shooter 3D",
+  "description": "A real-time 3D target shooting simulation controlled by hand gestures using MediaPipe and Three.js.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
